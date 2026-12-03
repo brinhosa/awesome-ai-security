@@ -155,6 +155,7 @@ This repository covers:
 | [CISA AI Security Best Practices](https://www.cisa.gov/ai) | [CISA](https://www.cisa.gov/) | AI system security guidance. |
 | [NVIDIA AI Red Team Practical Advice](https://developer.nvidia.com/blog/practical-llm-security-advice-from-the-nvidia-ai-red-team/) | [NVIDIA](https://www.nvidia.com/) | Key findings from AIRT assessments on securing AI-powered applications. |
 | [Salesforce Prompt Injection Detection Guide](https://www.salesforce.com/blog/prompt-injection-detection/) | [Salesforce](https://www.salesforce.com/) | Building trusted AI systems against prompt injection threats. |
+| [15-Point Agentic Go-Live Checklist](https://github.com/prodagentlab/agentic-go-live-checklist) | [ProdAgentLab](https://github.com/prodagentlab) | Binary pass/fail pre-deployment gates for production AI agents, mapped to OWASP Agentic Top 10 (ASI01–ASI10). |
 
 ---
 

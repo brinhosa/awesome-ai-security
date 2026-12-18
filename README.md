@@ -256,6 +256,7 @@ This repository covers:
 | Name | Author | Description |
 | ---- | ------ | ----------- |
 | [Lasso MCP Gateway](https://github.com/lasso-security/mcp-gateway) | [Lasso Security](https://lasso.security/) | First security-centric open-source solution for Model Context Protocol. |
+| [MCPShield](https://github.com/Nullvora/MCPShield) | [Nullvora](https://github.com/Nullvora) | Apache-2.0 local scanner for MCP server configurations and hardening checks, with an optional stdio runtime policy guard. |
 
 ---
 

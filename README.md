@@ -172,6 +172,7 @@ This repository covers:
 ## 🛡️ Defense & Guardrails
 | Name | Author | Description |
 | ---- | ------ | ----------- |
+| [AIGov Core](https://github.com/AIGovDev/aigov-core) | [AIGovDev](https://github.com/AIGovDev) | Rust runtime with a reference smolagents adapter for pre-execution authorization of registered tools and signed evidence verification. |
 | [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) | [NVIDIA](https://github.com/NVIDIA) | Programmable input/output/dialog/retrieval/execution controls. |
 | [LLM Guard](https://github.com/protectai/llm-guard) | [Protect AI](https://protectai.com/) | Runtime scanning, PII redaction, content filtering. |
 | [LocalMod](https://github.com/KOKOSde/localmod) | [KOKOSde](https://github.com/KOKOSde) | Self-hosted content moderation with prompt injection, toxicity, PII, and NSFW detection. 100% offline. |

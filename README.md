@@ -180,6 +180,7 @@ This repository covers:
 | [Prompt Armor](https://promptarmor.com/) | [Prompt Armor](https://promptarmor.com/) | Real-time detection and filtering of malicious prompts. |
 | [HiddenLayer AIM Security](https://hiddenlayer.com/) | [HiddenLayer](https://hiddenlayer.com/) | AI application monitoring, real-time threat detection, and zero-trust access controls. |
 | [CalypsoAI Moderator](https://www.calypsoai.com/) | [CalypsoAI](https://www.calypsoai.com/) | Commercial tool with audit trails, malicious code detection, and data loss protection. |
+| [PromptShield Lite](https://github.com/kentsmallt/promptshield-lite) | [kentsmallt](https://github.com/kentsmallt) | Zero-dependency Python CLI that checks AI agent tool calls (OpenAI, Anthropic, MCP, LangGraph) for prompt-injection overrides, path traversal, SSRF to metadata/private hosts, shell chaining, and secret egress; `--fail-on-block` exits 1 for CI gates. MIT. |
 
 ---
 

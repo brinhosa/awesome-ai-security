@@ -85,6 +85,7 @@ This repository covers:
 | [CodeGate](https://www.stacklok.com/) | [Stacklok](https://www.stacklok.com/) | Security proxy for LLMs and IDEs that filters input/output to prevent API key leakage and insecure code. |
 | [AIJack](https://github.com/Koukyosyumei/AIJack) | [Koukyosyumei](https://github.com/Koukyosyumei) | Open-source simulator for modeling security and privacy threats targeting ML systems. |
 | [Strix](https://github.com/usestrix/strix) | [usestrix](https://usestrix.com/) | "AI hacker" agents for CLI & CI/CD with automated security testing. |
+| [Soloknuckle](https://github.com/z99wE/soloknuckle) | [z99wE](https://github.com/z99wE) | Local CLI, MCP server, pre-commit hook, and GitHub Action that scans staged diffs for leaked secrets, risky patterns, and missing quality gates before push. |
 
 ---
 

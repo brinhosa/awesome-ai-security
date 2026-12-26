@@ -180,6 +180,7 @@ This repository covers:
 | [Prompt Armor](https://promptarmor.com/) | [Prompt Armor](https://promptarmor.com/) | Real-time detection and filtering of malicious prompts. |
 | [HiddenLayer AIM Security](https://hiddenlayer.com/) | [HiddenLayer](https://hiddenlayer.com/) | AI application monitoring, real-time threat detection, and zero-trust access controls. |
 | [CalypsoAI Moderator](https://www.calypsoai.com/) | [CalypsoAI](https://www.calypsoai.com/) | Commercial tool with audit trails, malicious code detection, and data loss protection. |
+| [ARGUS Guard 4B](https://github.com/Jalendar10/argus-guard) | [Jalendar Reddy Maligireddy](https://github.com/Jalendar10) | Open-source 4B guard model that checks prompts, tool output and MCP tool descriptions and returns allow, sanitize or block. Runs locally with Ollama. |
 
 ---
 

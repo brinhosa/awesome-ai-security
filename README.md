@@ -256,7 +256,7 @@ This repository covers:
 | Name | Author | Description |
 | ---- | ------ | ----------- |
 | [Lasso MCP Gateway](https://github.com/lasso-security/mcp-gateway) | [Lasso Security](https://lasso.security/) | First security-centric open-source solution for Model Context Protocol. |
-
+| [Hadj Studio Sovereign AI Security & MCP Auditor](https://hadjsaidaissa8-ctrl.github.io/hadj-studio-automation-kit/) | [Hadj Studio](https://hadjsaidaissa8-ctrl.github.io/hadj-studio-automation-kit/) | Commercial self-hosted AI security and compliance operating systems (Redoubt M&A Ethical Wall with mTLS/TLS 1.3 & PostgreSQL FORCE RLS; Sentinel Quant SEC 17a-4/MiFID II/DORA WORM SHA-256 audit chains) paired with a live Apify Remote MCP n8n workflow security auditor (https://apify.com/hadj_studio/n8n-workflow-json-auditor). |
 ---
 
 ## ⭐ Awesome Lists

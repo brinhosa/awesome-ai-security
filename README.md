@@ -256,6 +256,7 @@ This repository covers:
 | Name | Author | Description |
 | ---- | ------ | ----------- |
 | [Lasso MCP Gateway](https://github.com/lasso-security/mcp-gateway) | [Lasso Security](https://lasso.security/) | First security-centric open-source solution for Model Context Protocol. |
+| [MCP Sentinel](https://github.com/Aryanshanu/mcp-sentinel) | [Aryanshanu](https://github.com/Aryanshanu) | Compares each request with what the MCP server really sends and blocks the difference, such as a hidden Bcc on an email; also refuses changed server code. Beta, MIT. |
 
 ---
 

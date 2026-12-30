@@ -233,6 +233,7 @@ This repository covers:
 | [Phoenix](https://phoenix.arize.com/) | [Arize AI](https://arize.com/) | Open-source eval/monitoring. |
 | [Helicone](https://www.helicone.ai/) | [Helicone](https://www.helicone.ai/) | Proxy-based logging & analytics. |
 | [Dynatrace Davis AI](https://www.dynatrace.com/) | [Dynatrace](https://www.dynatrace.com/) | AI-driven root cause analysis with multidimensional baselining and predictive analytics. |
+| [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) | [NeoMundi](https://neomundi.io/) | Groups observed workflow steps into mission manifests for comparison and audit review. |
 
 ---
 
